@@ -1,0 +1,101 @@
+==================================================
+             AGENDA DE ESTUDOS - FABIO            
+==================================================
+
+📊 PROGRESSO ATUAL:
+-> 1º Semestre (Revisão): 0.00%
+-> 3º Semestre (Atual)  : 4.55%
+
+--------------------------------------------------
+              CRONOGRAMA DE AULAS POR DATA        
+--------------------------------------------------
+
+📅 DATA: 08/05/2026
+  [1º Sem] ID 01 | Infraestrutura de TI - WEBAULA01 - Apresentação e Infra
+  [3º Sem] ID 01 | Banco de Dados - WEBAULA01 - Apresentação e Objetivo ✅
+
+📅 DATA: 09/05/2026
+  [1º Sem] ID 02 | Fundamentos da Administração - Web01: Unidade 01 – Aulas 01 - 02
+  [3º Sem] ID 02 | Ética e Cidadania - Web01: Unidade 01 - Aula 01
+
+📅 DATA: 11/05/2026
+  [1º Sem] ID 03 | Pensamento Computacional - Web01: Unidade 1 – Aulas 1 e 2
+  [3º Sem] ID 03 | Gestão Ágil - Web01: Boas Vindas
+
+📅 DATA: 12/05/2026
+  [1º Sem] ID 04 | Pesquisa, Tecnologia e Sociedade - Boas-vindas Professor
+  [3º Sem] ID 04 | Projeto Integrador - Web 01 - Boas-vindas
+
+📅 DATA: 13/05/2026
+  [1º Sem] ID 05 | Infraestrutura de TI - WEBAULA02 - Servidor e Data Center
+  [3º Sem] ID 05 | LIBRAS - Web01: Boas-vindas
+
+📅 DATA: 14/05/2026
+  [1º Sem] ID 06 | Fundamentos da Administração - Web02: Unidade 01 – Aula(s) 01
+  [3º Sem] ID 06 | Banco de Dados - WEBAULA02 - Projeto Lógico e MER
+
+📅 DATA: 15/05/2026
+  [1º Sem] ID 07 | Pensamento Computacional - Web02: Unidades 2 e 3 – Aulas 3, 4 e 5
+  [3º Sem] ID 07 | Ética e Cidadania - Web02: Unidade 01 e 02
+
+📅 DATA: 16/05/2026
+  [1º Sem] ID 08 | Pesquisa, Tecnologia e Sociedade - Web02: Unidade 1 – Aula(s) 1 e 2
+  [3º Sem] ID 08 | Gestão Ágil - Web02
+
+📅 DATA: 18/05/2026
+  [1º Sem] ID 09 | Infraestrutura de TI - WEBAULA03 - Sistemas Operacionais
+  [3º Sem] ID 09 | Projeto Integrador - Web 02 - Orientações
+
+📅 DATA: 19/05/2026
+  [1º Sem] ID 10 | Fundamentos da Administração - Web03: Unidade 02 – Aula 03 - 04
+  [3º Sem] ID 10 | LIBRAS - Web02: Aulas 05-07
+
+📅 DATA: 20/05/2026
+  [1º Sem] ID 11 | Pensamento Computacional - Web03: Unidades 3 e 4 – Aulas 6 e 7
+  [3º Sem] ID 11 | Banco de Dados - WEBAULA03 - Normalização
+
+📅 DATA: 21/05/2026
+  [1º Sem] ID 12 | Pesquisa, Tecnologia e Sociedade - Web03: Unidade 2 – Aula(s) 3 e 4
+  [3º Sem] ID 12 | Ética e Cidadania - Web03
+
+📅 DATA: 22/05/2026
+  [1º Sem] ID 13 | Infraestrutura de TI - WEBAULA04 - Comunicação e Redes
+  [3º Sem] ID 13 | Gestão Ágil - Web03
+
+📅 DATA: 23/05/2026
+  [1º Sem] ID 14 | Fundamentos da Administração - Web04: Unidade 03 – Aulas 05 - 06
+  [3º Sem] ID 14 | Projeto Integrador - Web 03 - Orientações
+
+📅 DATA: 25/05/2026
+  [1º Sem] ID 15 | Pensamento Computacional - Web04: Unidade 4 – Aula 08
+  [3º Sem] ID 15 | LIBRAS - Web03: Aulas 08-10
+
+📅 DATA: 26/05/2026
+  [1º Sem] ID 16 | Pesquisa, Tecnologia e Sociedade - Web04: Unidade 3 – Aula(s) 5 e 6
+  [3º Sem] ID 16 | Banco de Dados - WEBAULA04 - Projeto Físico
+
+📅 DATA: 27/05/2026
+  [1º Sem] ID 17 | Infraestrutura de TI - WEBAULA05 - Virtualização e Cloud Computing
+  [3º Sem] ID 17 | Projeto Integrador - Web 1 - Segunda Etapa
+
+📅 DATA: 28/05/2026
+  [1º Sem] ID 18 | Fundamentos da Administração - Web05: Unidade 04 – Aulas 07 -08
+  [3º Sem] ID 18 | LIBRAS - Web04: Aulas 11-13
+
+📅 DATA: 29/05/2026
+  [1º Sem] ID 19 | Pensamento Computacional - Web05: Unidade 4 – Aula 8 (Extra)
+  [3º Sem] ID 19 | Banco de Dados - WEBAULA05 - Algebra Relacional
+
+📅 DATA: 30/05/2026
+  [1º Sem] ID 20 | Pesquisa, Tecnologia e Sociedade - Web05: Unidade 4 – Aula(s) 7 e 8
+  [3º Sem] ID 20 | Projeto Integrador - Web 2 - Segunda Etapa
+
+📅 DATA: 01/06/2026
+  [1º Sem] ID 21 | Infraestrutura de TI - WEBAULA06 - Dúvidas e revisão
+  [3º Sem] ID 21 | LIBRAS - Web05: Aulas 14-16
+
+📅 DATA: 02/06/2026
+  [3º Sem] ID 22 | Banco de Dados - WEBAULA06 - Segurança e Programação
+
+==================================================
+Bons estudos! Foco na reta final.
